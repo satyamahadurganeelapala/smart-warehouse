@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SmartFulfill — Warehouse Operations</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="brand"><span class="brandmark">SF</span><div><b>SmartFulfill</b><small>Warehouse OS</small></div></div>
+  <nav>
+    <button class="nav active" data-page="dashboard">⌂ <span>Dashboard</span></button>
+    <button class="nav" data-page="inventory">▦ <span>Inventory</span></button>
+    <button class="nav" data-page="orders">🛒 <span>Orders</span></button>
+    <button class="nav" data-page="picking">✓ <span>Picking</span></button>
+    <button class="nav" data-page="packing">▣ <span>Packing & QC</span></button>
+    <button class="nav" data-page="exceptions">⚠ <span>Exceptions</span></button>
+    <button class="nav" data-page="dispatch">➜ <span>Dispatch</span></button>
+    <button class="nav" data-page="analytics">◔ <span>Analytics</span></button>
+  </nav>
+  <div class="side-foot"><span class="dot"></span> System operational</div>
+</aside>
+
+<main>
+<header class="topbar">
+  <div class="mobile-title">SmartFulfill</div>
+  <div class="search">⌕ <input id="search" placeholder="Search orders, SKU, products..."></div>
+  <div class="top-actions"><span>🔔</span><div class="avatar">A</div><b>Admin</b></div>
+</header>
+<section id="content"></section>
+</main>
+</div>
+<div id="toast"></div>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
